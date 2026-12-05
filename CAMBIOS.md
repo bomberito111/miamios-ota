@@ -1,5 +1,12 @@
 # Cambios de miamiOS
 
+## 2.0.1 — 5 de diciembre de 2026
+- Incluye todo lo de 2.0, que no alcanzó a publicarse.
+- Ajustes sin repetidos: "Batería real" pasa a Carga › Estado de la batería; fuera "Uso de red por app", el selector de color duplicado y el índice del Panel (ahora "Antenas y satélite").
+- Carga rápida: vuelve a cargar a 9 V; con pantalla encendida ya no baja a 300 mA por un sensor de placa caliente, y se protege con la temperatura real de la batería.
+- WiFi: menos saltos entre router y repetidor (puntuación de roaming activada).
+- Satélites 2.2 y Datos por satélite pasan a ser parte del sistema; desaparece el aviso de integridad.
+
 ## 2.0 — 26 de noviembre de 2026
 - Incluye todo lo de 1.8.5 (Diagnóstico, Señal con medidor de subida, Cámara 1.1, SOS satelital), que no alcanzó a publicarse.
 - Señal rehecha al estilo nativo de Ajustes (Redes e Internet).
