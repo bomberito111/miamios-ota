@@ -78,5 +78,21 @@
     "ota_property_files": "payload_metadata.bin:1513:136772,payload.bin:1513:1724252167,payload_properties.txt:1724253748:156,apex_info.pb:42:1414,metadata:1724255261:619,metadata.pb:1724255958:1058   "
    }
   ]
+ },
+ {
+  "datetime": 1796470537,
+  "version": "2.0.1",
+  "type": "MIAMIOS",
+  "files": [
+   {
+    "filename": "miamiOS-2.0.1-miami.zip",
+    "sha256": "155f34caf3beb83dd2af2eb8d3394bca5caa6c63f9ffb409618d4b6e0f5d32c4",
+    "size": 1723107101,
+    "url": "https://github.com/bomberito111/miamios-ota/releases/download/2.0.1/miamiOS-2.0.1-miami.zip",
+    "os_sdk_level": 37,
+    "os_patch_level": "2026-10-01",
+    "ota_property_files": "payload_metadata.bin:1497:136772,payload.bin:1497:1723100547,payload_properties.txt:1723102096:156,apex_info.pb:42:1414,metadata:1723103577:619,metadata.pb:1723104258:1058   "
+   }
+  ]
  }
 ]
